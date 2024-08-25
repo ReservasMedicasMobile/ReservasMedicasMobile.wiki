@@ -1,1 +1,0 @@
-[Ceremonias Scrum](https://github.com/ReservasMedicasMobile/ReservasMedicasMobile/wiki/_new?wiki%5Bname%5D=_Footer)
