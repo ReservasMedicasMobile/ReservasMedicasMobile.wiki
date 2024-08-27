@@ -1,6 +1,6 @@
-Mónica Antich - Mail: [crangelvillarrealbarroso@gmail.com](mailto:crangelvillarrealbarroso@gmail.com) / Usuario de GitHub: Angelvill321
+Mónica Antich - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
 
-Axel Cardozo - Mail: [kakashigame4564@gmail.com](mailto:kakashigame4564@gmail.com) / Usuario de GitHub: ExpertHacker444
+Jesica Aramayo - Mail: [jessie.aramayo@gmail.com](mailto:jessie.aramayo@gmail.com) / Usuario de GitHub: Jesica-A
 
 Florencia Maldonado - Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
 
@@ -8,12 +8,12 @@ Daniel Alejandro Segall - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60
 
 Leandro Santiago - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
 
-Juan Pablo Suarez - Mail: [juanpa09y@gmail.com](mailto:juanpa09y@gmail.com) / Usuario de GitHub: JuanPSuarez
+Matias Sorrentino - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
 
-Giuliana Sofía Gesto - Mail: [Yellowgsg@gmail.com](mailto:Yellowgsg@gmail.com) / Usuario de GitHub: gsgesto
+Luis Alejo Lucero - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
 
-Jorgelina Sapp - Mail: [jorgelinasapp@gmail.com](mailto:jorgelinasapp@gmail.com) / Usuario de GitHub: jorgelinasapp
+Axel Cardozo - Mail: [axelcardozo4678@gmail.com](mailto:axelcardozo4678@gmail.com) / Usuario de GitHub: ExpertHacker444
 
-Luciana Pucheta Iceta - Mail: [puchetaluchi@gmail.com](mailto:puchetaluchi@gmail.com) / Usuario de GitHub: Luchipucheta
+Jon Jonathan Arias - Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
 
-Mónica Valeria Zapata - Mail: [profemonicazapata@gmail.com](mailto:profemonicazapata@gmail.com) / Usuario de GitHub: mvzapata
+Sebastián Balestri - Mail: [balestri@gmail.com](mailto:balestri@gmail.com) / Usuario de GitHub: sinistri
