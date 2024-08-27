@@ -1,19 +1,33 @@
-Mónica Antich - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
+| Integrante                  | Rol            | Condición  |
+|-----------------------------|----------------|------------|
+| Jon Jonathan Arias   | Scrum Master - Developer    | Presente   |
+| Mónica Antich               | Developer       | Presente   |
+| Jesica Aramayo         | Developer       | Presente   |
+| Florencia Maldonado    | Developer       | Presente   |
+| Daniel Alejandro Segall            | Developer       | Presente   |
+| Leandro Santiago          | Developer       | Presente   |
+| Matias Sorrentino       | Developer       | Presente   |
+| Luis Alejo Lucero              | Developer       | Presente    |
+| Axel Cardozo     | Developer       | Presente    |
+| Sebastián Balestri       | Developer       | Presente   |
 
-Jesica Aramayo - Mail: [jessie.aramayo@gmail.com](mailto:jessie.aramayo@gmail.com) / Usuario de GitHub: Jesica-A
 
-Florencia Maldonado - Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
+* Jon Jonathan Arias - Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
 
-Daniel Alejandro Segall - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60@gmail.com) / Usuario de GitHub: pupaycleo
+* Mónica Antich - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
 
-Leandro Santiago - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
+* Jesica Aramayo - Mail: [jessie.aramayo@gmail.com](mailto:jessie.aramayo@gmail.com) / Usuario de GitHub: Jesica-A
 
-Matias Sorrentino - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
+* Florencia Maldonado - Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
 
-Luis Alejo Lucero - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
+* Daniel Alejandro Segall - Mail: [segalldaniel60@gmail.com](mailto:segalldaniel60@gmail.com) / Usuario de GitHub: pupaycleo
 
-Axel Cardozo - Mail: [axelcardozo4678@gmail.com](mailto:axelcardozo4678@gmail.com) / Usuario de GitHub: ExpertHacker444
+* Leandro Santiago - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
 
-Jon Jonathan Arias - Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
+* Matias Sorrentino - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
 
-Sebastián Balestri - Mail: [balestri@gmail.com](mailto:balestri@gmail.com) / Usuario de GitHub: sinistri
+* Luis Alejo Lucero - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
+
+* Axel Cardozo - Mail: [axelcardozo4678@gmail.com](mailto:axelcardozo4678@gmail.com) / Usuario de GitHub: ExpertHacker444
+
+* Sebastián Balestri - Mail: [balestri@gmail.com](mailto:balestri@gmail.com) / Usuario de GitHub: sinistri
