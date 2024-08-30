@@ -154,7 +154,7 @@ Hubo algunas discrepancias respecto de la definición de los criterios de acepta
 Conclusión:   
 Los miembros del equipo están participando activamente con las tareas asignadas. Pudimos revisar algunos aspectos que nos generaban incertidumbre, con la finalidad de seguir mejorando.
 
-## RETROSPECTIVE
+## Retrospective
 
 Fecha: 29/08/2024  
 
