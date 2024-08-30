@@ -154,7 +154,7 @@ Hubo algunas discrepancias respecto de la definición de los criterios de acepta
 Conclusión:   
 Los miembros del equipo están participando activamente con las tareas asignadas. Pudimos revisar algunos aspectos que nos generaban incertidumbre, con la finalidad de seguir mejorando.
 
-##RETROSPECTIVE
+## RETROSPECTIVE
 
 Fecha: 29/08/2024  
 
@@ -171,18 +171,18 @@ Participantes:
 * Leandro Santiago  
 * Sebastián Balestri 
 
-## Que salió bien:
+Que salió bien:
 * Colaboración entre los miembros del equipo
 * Manejo correcto de los tiempos
 * Comunicación
 * Supimos pedir ayuda en los casos que fueron necesario
 * Predisposición para cumplimentar tareas
 
-## Que podemos mejorar:
+Que podemos mejorar:
 * Ponernos de acuerdo antes sobre temas de importancia
 * No perder tiempo valioso en tareas que no son demasiado relevante
 * Respetar las prioridades que pusimos en un principio para evitar desviaciones innecesarias en el plazo estipulado
 
-## Plan de acción:
+Plan de acción:
 * Generar un orden de prioridades de las tareas y cumplimentarlas.
 * Estimar los plazos de tareas que generan dependencia para no producir retrasos en los demás compañeros
