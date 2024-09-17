@@ -248,7 +248,8 @@ Obstáculos:
 No hemos enfrentado inconvenientes significativos en los primeros días. Se avanza de acuerdo a lo planificado y a los plazos estipulados.
 
 Conclusión:  
-El progreso hasta el momento ha sido positivo y sin contratiempos significativos. Todos los objetivos se han cumplido según lo previsto en la plannig. Vamos a continuar manteniendo la comunicación abierta y colaborativa. Si surge algún desafío inesperado, debemos dar aviso para abordarlo de inmediato y así garantizar el cumplimiento de las tareas dentro de los plazos propuestos.
+El progreso hasta el momento ha sido positivo y sin contratiempos significativos. Todos los objetivos se han cumplido según lo previsto en la plannig.
+Vamos a continuar manteniendo la comunicación abierta y colaborativa. Si surge algún desafío inesperado, debemos dar aviso para abordarlo de inmediato y así garantizar el cumplimiento de las tareas dentro de los plazos propuestos.
 
 ## Daily 2
 
