@@ -124,36 +124,6 @@ Hubo algunas discrepancias respecto de la definición de los criterios de acepta
 Conclusión:   
 Los miembros del equipo están participando activamente con las tareas asignadas. Pudimos revisar algunos aspectos que nos generaban incertidumbre, con la finalidad de seguir mejorando.
 
-## Daily 3
-
-Fecha: 28/08/2024  
-
-Participantes:  
-
-* Jon Arias (Scrum Master)  
-* Mónica Antich  
-* Jesica Aramayo  
-* Matías Sorrentino  
-* Alejo Lucero  
-* Daniel Segall  
-* Axel Cardozo  
-* Florencia Maldonado  
-* Leandro Santiago  
-* Sebastián Balestri  
-  
-Temas tratados:  
-
-* Revisión de la documentación existente 
-* Control del documento IEEE 830 y del formulario de historias de usuario y de criterios de aceptación 
-* Revisión de las historias de usuario y respectivas tareas
-* Revisión de la asignación de tareas
-
-Obstáculos:  
-Hubo algunas discrepancias respecto de la definición de los criterios de aceptación, pero supimos escucharnos y llegar a la mejor definición para el equipo.
- 
-Conclusión:   
-Los miembros del equipo están participando activamente con las tareas asignadas. Pudimos revisar algunos aspectos que nos generaban incertidumbre, con la finalidad de seguir mejorando.
-
 ## Retrospective
 
 Fecha: 29/08/2024  
@@ -277,8 +247,8 @@ Temas tratados:
 * Comenzamos a revisar los casos de pruebas solicitados  
 
 Obstáculos:  
-Hubo inconvenientes con las dependencias de Android Studio, para poner sincronizar con el Gradle. Varios compañeros no podían ver el diseño generado porque les aparecía error.
-Surgió un problema en los directorios dentro de la rama developer en Git Hub, lo que afectó la estructura del proyecto. Algunos archivos y carpetas fueron movidos o eliminados accidentalmente, lo que generó inconsistencias en el entorno de desarrollo.
+### Hubo inconvenientes con las dependencias de Android Studio, para poner sincronizar con el Gradle. Varios compañeros no podían ver el diseño generado porque les aparecía error.
+### Surgió un problema en los directorios dentro de la rama developer en Git Hub, lo que afectó la estructura del proyecto. Algunos archivos y carpetas fueron movidos o eliminados accidentalmente, lo que generó inconsistencias en el entorno de desarrollo.
 
 Conclusión:   
 Todos los integrantes del equipo continúan de acuerdo a lo planeado, salvo los que tuvieron inconvenientes de sincronización, lo cual se pudo resolver en ese momento haciendo actualizaciones.  
