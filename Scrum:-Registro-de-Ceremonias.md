@@ -247,8 +247,8 @@ Temas tratados:
 * Comenzamos a revisar los casos de pruebas solicitados  
 
 Obstáculos:  
-### Hubo inconvenientes con las dependencias de Android Studio, para poner sincronizar con el Gradle. Varios compañeros no podían ver el diseño generado porque les aparecía error.
-### Surgió un problema en los directorios dentro de la rama developer en Git Hub, lo que afectó la estructura del proyecto. Algunos archivos y carpetas fueron movidos o eliminados accidentalmente, lo que generó inconsistencias en el entorno de desarrollo.
+Hubo inconvenientes con las dependencias de Android Studio, para poner sincronizar con el Gradle. Varios compañeros no podían ver el diseño generado porque les aparecía error.
+Surgió un problema en los directorios dentro de la rama developer en Git Hub, lo que afectó la estructura del proyecto. Algunos archivos y carpetas fueron movidos o eliminados accidentalmente, lo que generó inconsistencias en el entorno de desarrollo.
 
 Conclusión:   
 Todos los integrantes del equipo continúan de acuerdo a lo planeado, salvo los que tuvieron inconvenientes de sincronización, lo cual se pudo resolver en ese momento haciendo actualizaciones.  
