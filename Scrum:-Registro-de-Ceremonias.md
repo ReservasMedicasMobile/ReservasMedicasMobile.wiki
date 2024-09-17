@@ -6,13 +6,13 @@ Fecha: 14/08/2024.
 
 Participantes: 
 
+* Jon Arias (Scrum Master)
 * Mónica Antich 
 * Jesica Aramayo 
 * Matías Sorrentino 
 * Alejo Lucero 
 * Daniel Segall 
-* Axel Cardozo 
-* Jonathan Arias 
+* Axel Cardozo  
 * Florencia Maldonado 
 * Leandro Santiago 
 * Sebastián Balestri 
@@ -37,7 +37,7 @@ Fecha: 19/08/2024
 
 Participantes: 
 
-* Jonathan Arias (Scrum Master) 
+* Jon Arias (Scrum Master) 
 * Mónica Antich 
 * Jesica Aramayo 
 * Matías Sorrentino 
@@ -69,7 +69,7 @@ Fecha: 19/08/2024
 
 Participantes:  
 
-* Jonathan Arias (Scrum Master)  
+* Jon Arias (Scrum Master)  
 * Mónica Antich  
 * Jesica Aramayo  
 * Matías Sorrentino  
@@ -100,7 +100,7 @@ Fecha: 28/08/2024
 
 Participantes:  
 
-* Jonathan Arias (Scrum Master)  
+* Jon Arias (Scrum Master)  
 * Mónica Antich  
 * Jesica Aramayo  
 * Matías Sorrentino  
@@ -130,7 +130,7 @@ Fecha: 28/08/2024
 
 Participantes:  
 
-* Jonathan Arias (Scrum Master)  
+* Jon Arias (Scrum Master)  
 * Mónica Antich  
 * Jesica Aramayo  
 * Matías Sorrentino  
@@ -160,7 +160,7 @@ Fecha: 29/08/2024
 
 Participantes:  
 
-* Jonathan Arias (Scrum Master)  
+* Jon Arias (Scrum Master)  
 * Mónica Antich  
 * Jesica Aramayo  
 * Matías Sorrentino  
@@ -186,3 +186,133 @@ Que podemos mejorar:
 Plan de acción:
 * Generar un orden de prioridades de las tareas y cumplimentarlas.
 * Estimar los plazos de tareas que generan dependencia para no producir retrasos en los demás compañeros
+
+# Sprint 1
+
+## Planning
+
+Fecha: 02/09/2024. 
+
+Participantes: 
+
+* Jon Arias (Scrum Master)
+* Mónica Antich 
+* Jesica Aramayo 
+* Matías Sorrentino 
+* Alejo Lucero 
+* Daniel Segall 
+* Axel Cardozo 
+* Florencia Maldonado 
+* Leandro Santiago 
+* Sebastián Balestri 
+
+La planning tuvo como temas destacados: 
+
+* Análisis de los requerimientos del sprint 
+* Elección de las tareas a llevar a cabo
+* Jerarquización de las tareas según orden de prioridad
+* Revisión de los criterios de aceptación de cada historia de usuario
+* Designación de tareas entre los integrantes del equipo  
+* Estimación de plazos para cumplimentar las tareas de acuerdo las dependencias entre sí
+* Definición de la estructura de diseño de la aplicación móvil
+* Revisión de la documentación y designación de encargados para llevarla al día
+* Revisión de puntos claves para establecer como se va a llevar adelante la creación del plan de seguridad
+
+## Daily 1
+
+Fecha: 04/09/2024 
+
+Participantes: 
+
+* Jon Arias (Scrum Master) 
+* Mónica Antich 
+* Jesica Aramayo 
+* Matías Sorrentino 
+* Alejo Lucero 
+* Daniel Segall 
+* Axel Cardozo 
+* Florencia Maldonado 
+* Leandro Santiago 
+* Sebastián Balestri 
+
+Temas tratados: 
+
+* Seguimiento de las tareas asignadas a cada integrante del equipo, revisando los plazos estimados en la plannig. 
+* Revisión de las tareas dependientes entre sí, para respetar el orden de prioridad
+* Validación de los puntos solicitados para el sprint 1 
+* Revisión del documento IEEE 830 para asegurarnos de que se efectúen las actualizaciones necesarias 
+* Revisión de las dependencias de Android Studio solicitadas para el proyecto
+* Revisión de la estructura de GitHub
+
+Obstáculos: 
+No hemos enfrentado inconvenientes significativos en los primeros días. Se avanza de acuerdo a lo planificado y a los plazos estipulados.
+
+Conclusión:  
+El progreso hasta el momento ha sido positivo y sin contratiempos significativos. Todos los objetivos se han cumplido según lo previsto en la plannig. Vamos a continuar manteniendo la comunicación abierta y colaborativa. Si surge algún desafío inesperado, debemos dar aviso para abordarlo de inmediato y así garantizar el cumplimiento de las tareas dentro de los plazos propuestos.
+
+## Daily 2
+
+Fecha: 10/09/2024  
+
+Participantes:  
+
+* Jonathan Arias (Scrum Master)  
+* Mónica Antich  
+* Jesica Aramayo  
+* Matías Sorrentino  
+* Alejo Lucero  
+* Daniel Segall  
+* Axel Cardozo  
+* Florencia Maldonado  
+* Leandro Santiago  
+* Sebastián Balestri  
+  
+Temas tratados:  
+
+* Seguimiento de las tareas asignadas a cada integrante, teniendo en cuenta los plazos estimados de conclusión
+* Revisión de la documentación asentada en la wiki
+* Vista y control del documento IEEE 830
+* Revisión de los puntos claves para crear el plan de seguridad solicitado
+* Comenzamos a revisar los casos de pruebas solicitados  
+
+Obstáculos:  
+Hubo inconvenientes con las dependencias de Android Studio, para poner sincronizar con el Gradle. Varios compañeros no podían ver el diseño generado porque les aparecía error.
+Surgió un problema en los directorios dentro de la rama developer en Git Hub, lo que afectó la estructura del proyecto. Algunos archivos y carpetas fueron movidos o eliminados accidentalmente, lo que generó inconsistencias en el entorno de desarrollo.
+
+Conclusión:   
+Todos los integrantes del equipo continúan de acuerdo a lo planeado, salvo los que tuvieron inconvenientes de sincronización, lo cual se pudo resolver en ese momento haciendo actualizaciones.  
+Se espera que se pongan al día con las tareas para seguir de acuerdo a los plazos. 
+Decidimos seguir teniendo como punto principal la comunicación activa, para resolver los conflictos que se presenten a tiempo.  
+El problema de directorio se logró resolver revisando las ramas, carpetas y borrando algunas que no correspondían.
+
+## Daily 3
+
+Fecha: 16/09/2024  
+
+Participantes:  
+
+* Jonathan Arias (Scrum Master)  
+* Mónica Antich  
+* Jesica Aramayo  
+* Matías Sorrentino  
+* Alejo Lucero  
+* Daniel Segall  
+* Axel Cardozo  
+* Florencia Maldonado  
+* Leandro Santiago 
+  
+Temas tratados:  
+
+* Seguimiento de las tareas asignadas a cada integrante para verificar si queda algún punto que requiera mayor atención
+* Revisión del documento IEEE 830 para que quede completo, al igual que la wiki.
+* Revisión de las tareas ya completas para ver como corren
+* Verificamos el diseño de la aplicación
+
+Obstáculos:  
+Hubo una baja en el equipo, del compañero Sebastián Balestri, por lo cual se revisaron sus tareas y lo que había cumplimentado hasta el momento, para ver que faltaba y hacer la asignación entre los demás integrantes. 
+Se visualizaron inconsistencias en el diseño, que hubo que revisar para que quede armónica la parte del Front de la aplicación.
+
+Conclusión:   
+Los miembros del equipo continúan bastante enfocados en el proyecto y las tareas asignadas.
+Hasta el momento se cumplen los plazos de manera correcta y las tareas principales están ya efectuadas. 
+Se da soporte a las tareas del compañero que se dió de baja, para cumplir con lo solicitado y con los plazos de finalización. 
