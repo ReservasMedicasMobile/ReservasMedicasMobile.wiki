@@ -282,8 +282,43 @@ Temas tratados:
 Obstáculos:  
 Hubo una baja en el equipo, del compañero Sebastián Balestri, por lo cual se revisaron sus tareas y lo que había cumplimentado hasta el momento, para ver que faltaba y hacer la asignación entre los demás integrantes. 
 Se visualizaron inconsistencias en el diseño, que hubo que revisar para que quede armónica la parte del Front de la aplicación.
+Problemas con la visualización del proyecto una vez que se intenta subir a GitHub en la rama main.
 
 Conclusión:   
 Los miembros del equipo continúan bastante enfocados en el proyecto y las tareas asignadas.
 Hasta el momento se cumplen los plazos de manera correcta y las tareas principales están ya efectuadas. 
 Se da soporte a las tareas del compañero que se dió de baja, para cumplir con lo solicitado y con los plazos de finalización. 
+
+
+## Retrospectiva
+
+Fecha: 17/09/2024
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Mónica Antich
+* Jesica Aramayo
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Axel Cardozo
+* Florencia Maldonado
+* Leandro Santiago
+
+Que salió bien:
+* La entrega de funcionalidades fue puntual y cumplió con los estándares de calidad esperados
+* Se realizaron revisiones de código de manera efectiva 
+* Pudimos compartir ideas e inquietudes para generar un mejor proyecto
+* Supimos hacer frente a un imprevisto como lo fue el abandono de un miembro del equipo
+
+Que podemos mejorar:
+* Aumentar la claridad en las especificaciones de las tareas y el diseño visual desde el inicio
+* Mejorar la gestión del tiempo y tener mayor cantidad de reuniones para ser más eficientes
+* Ser mas cuidadosos en el uso de GitHub, para no crear conflictos entre ramas
+
+Plan de acción:
+* Definir plantillas de especificaciones para las tareas que incluyan criterios claros de aceptación
+* Establecer un límite de tiempo para cada punto de la agenda en las reuniones, para lograr tratar todos los temas
+* Diseñar previamente la parte visual de una manera clara, para evitar conflictos
+* Esperar indicaciones respecto a las ramas y subir en orden nuestro trabajo individual a GitHub
