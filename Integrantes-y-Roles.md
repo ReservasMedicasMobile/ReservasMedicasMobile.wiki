@@ -30,4 +30,5 @@
 
 * Axel Cardozo - Mail: [axelcardozo4678@gmail.com](mailto:axelcardozo4678@gmail.com) / Usuario de GitHub: ExpertHacker444
 
-* Sebastián Balestri - Mail: [balestri@gmail.com](mailto:balestri@gmail.com) / Usuario de GitHub: sinistri
+## Novedades
+SPRINT 1:  Sebastián Balestri - Mail: [balestri@gmail.com](mailto:balestri@gmail.com) / Usuario de GitHub: sinistri
