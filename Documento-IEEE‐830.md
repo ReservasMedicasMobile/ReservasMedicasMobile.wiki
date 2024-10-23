@@ -9,4 +9,4 @@ Este documento es esencial en el ciclo de vida del desarrollo de software, ya qu
 * **El uso del IEEE 830 promueve** una mejor planificación, gestión de riesgos y éxito en la entrega del proyecto, al tiempo que minimiza malentendidos y ambigüedades en la fase de requisitos.
 
 
-[DOCUMENTO IEEE-830 de Reservas Médicas Mobile](https://docs.google.com/document/d/1EtAyEwrTs3w-MKp0pd6ZfTS26NavM769/edit)
+> [DOCUMENTO IEEE-830 de Reservas Médicas Mobile](https://docs.google.com/document/d/1EtAyEwrTs3w-MKp0pd6ZfTS26NavM769/edit)
