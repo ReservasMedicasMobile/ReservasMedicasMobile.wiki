@@ -104,3 +104,32 @@
 * Implementación de Autorización: Establecer perfiles de usuario y permisos adecuados para restringir el acceso según las funciones.
 
 ## 9. Video de Elección y Fundamentación
+
+## 10. Interrelación Ciberseguridad y Testing
+### Planificación de Casos de Prueba
+Para garantizar que las políticas de seguridad se implementen adecuadamente, se han planificado los siguientes casos de prueba, asignando frecuencia y responsables:
+
+### Caso de Prueba: Validación de Autenticación Multifactor (MFA)
+* Descripción: Verificar que el sistema requiera autenticación multifactor para acceder a recursos críticos.
+* Frecuencia: Mensual.
+* Responsable: Ingeniero de QA.
+
+### Caso de Prueba: Revisión de Permisos de Acceso
+* Descripción: Realizar una auditoría de accesos para asegurar que los permisos asignados cumplan con el principio de menor privilegio.
+* Frecuencia: Trimestral.
+* Responsable: Auditor Interno.
+
+### Caso de Prueba: Encriptación de Datos Sensibles
+* Descripción: Comprobar que todos los datos sensibles estén encriptados tanto en tránsito como en reposo.
+* Frecuencia: Anual.
+* Responsable: Ingeniero de Seguridad.
+
+### Caso de Prueba: Detección de Actividades Sospechosas
+* Descripción: Evaluar el sistema de monitoreo para garantizar que detecte y registre actividades inusuales.
+* Frecuencia: Mensual.
+* Responsable: Ingeniero de Seguridad.
+
+### Caso de Prueba: Procedimiento de Baja de Empleados
+* Descripción: Verificar que los accesos de los empleados dados de baja se desactiven de inmediato.
+* Frecuencia: Inmediato tras la baja.
+* Responsable: Recursos Humanos.
