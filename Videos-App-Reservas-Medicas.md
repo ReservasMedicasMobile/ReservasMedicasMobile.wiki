@@ -1,12 +1,13 @@
-## [Video Muestra de Navegabilidad de nuestra App](https://youtu.be/d0n7u-VfFC8) <br>
+A continuación, presentamos una serie de videos que demuestran las funcionalidades y características clave de nuestra aplicación Reservas Médicas Mobile. Estos videos están diseñados para ayudar a los usuarios a comprender mejor la navegación, el funcionamiento y las medidas de ciberseguridad implementadas.
 
+## Navegabilidad
+Este video muestra la navegación dentro de la aplicación, destacando las diferentes secciones y cómo acceder a ellas de manera intuitiva.  
+> [Video muestra de Navegabilidad de nuestra Aplicacion](https://youtu.be/d0n7u-VfFC8) <br>
 
+## App funcional
+En este video, se presenta la aplicación en funcionamiento. Se demuestran todas las características de nuestra aplicación
+> [Video muestra de Aplicacion Funcional]()
 
-
-
-### # # https://drive.google.com/file/d/1xnX7v4YeuKBqaKxhTooCG_ZdhoFCBnei/view?usp=sharing
-### # # https://drive.google.com/file/d/1Q4gCYNGcGMG2OuL_h_P_bVKz_G2B95o3/view?usp=sharing
-### # # https://drive.google.com/file/d/1Br2G665qTj5rLKrFHhqjf9hKuX98Rd1m/view?usp=sharing
-### # # https://drive.google.com/file/d/1kTHNC_x5Ux9rppmMKgfqpj-EbhGGXtSN/view?usp=sharing
-### # # https://drive.google.com/file/d/18Zrz-ZEf82-CNWj06NIiIg2AHL8mCx0u/view?usp=sharing
-### # # https://drive.google.com/file/d/1ElvVORhHUshjQ-iTbvB--R55H38v4K7Z/view?usp=sharing# 
+## Ciberseguridad
+ste video ofrece una visión general de las medidas de ciberseguridad implementadas en nuestra aplicación, incluyendo la fundamentación y el desarrollo de los procesos de autenticación y autorización.
+> [Video Ciberseguridad - Fundamentación y desarrollo de autenticacion y autorizacion]()
