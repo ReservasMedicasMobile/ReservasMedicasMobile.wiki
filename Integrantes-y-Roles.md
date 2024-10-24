@@ -9,7 +9,7 @@
 | Matias Sorrentino       | Developer       | Presente   |
 | Luis Alejo Lucero              | Developer       | Presente    |
 | Axel Cardozo     | Developer       | Presente    |
-| Sebastián Balestri       | Developer       | Presente   |
+| Sebastián Balestri       | Developer       | Abandonó   |
 
 
 * Jon Jonathan Arias - Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
