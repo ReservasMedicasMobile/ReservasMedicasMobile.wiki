@@ -4,43 +4,39 @@ Bienvenido a la Wiki del proyecto Reservas Médicas Mobile, una aplicación dise
 Reservas Médicas Mobile es una extensión del sistema de reserva médica previamente desarrollado en una plataforma web. La aplicación móvil permite a los usuarios/pacientes gestionar sus citas médicas de forma accesible y conveniente, todo desde sus smartphones. Con un backend desarrollado en Django y un frontend en Android Studio, la aplicación ofrece funcionalidades clave para mejorar la experiencia del usuario.
 
 ## Navegación de la Wiki
+Ciberseguridad
+Documentación sobre las medidas y políticas de seguridad implementadas para proteger la información y garantizar la integridad del sistema.
+
 ### 1. Ciberseguridad
-Una visión general de los principios y prácticas fundamentales de la ciberseguridad aplicados en nuestro proyecto.
+Documentación sobre las medidas y políticas de seguridad implementadas para proteger la información y garantizar la integridad del sistema.
 
-### 2. Políticas de Seguridad y Gestión de Accesos
-* Gestión de Accesos y Permisos: Estrategias para gestionar el acceso a la información y recursos críticos.
-* Control de Acceso Basado en Roles (RBAC): Implementación de RBAC para asegurar el acceso adecuado.
+### 2. Documento IEEE-830
+Descripción y especificaciones del proyecto según el estándar IEEE-830, que proporciona una guía para la documentación de requisitos.
 
-### 3. Seguridad del Código y Repositorios
-* Uso de Repositorios Privados: Mejores prácticas para mantener la seguridad en el manejo de repositorios.
-* Configuración de Autenticación y Autorización: Métodos para asegurar la autenticación y autorización.
+### 3. Historias de Usuario y Criterios de Aceptación
+Un conjunto de historias que representan las funcionalidades desde la perspectiva del usuario, junto con los criterios que determinan su aceptación.
 
-### 4. Protección de Datos Sensibles
-* Encriptación de Datos: Técnicas de encriptación para proteger información crítica.
-* Políticas de Manejo de Datos: Normativas para el manejo y almacenamiento de datos sensibles.
+### 4. Integrantes y Roles
+Información sobre los miembros del equipo y sus respectivos roles en el proyecto, facilitando la colaboración y la asignación de responsabilidades.
 
-### 5. Procedimientos de Baja
-* Procedimiento de Baja de Empleados: Proceso para la baja segura de empleados.
-* Documentación y Transferencia de Conocimientos: Estrategias para documentar y transferir conocimientos clave.
+### 5. Scrum: Registro de Ceremonias
+Detalles de las ceremonias del framework Scrum, incluyendo reuniones de planificación, dailies y retrospectivas.
 
-### 6. Políticas Internas y Acuerdos
-* Acuerdos de Confidencialidad: Políticas para proteger la información confidencial.
-* Políticas de Seguridad de la Información: Normativas de seguridad que guían nuestras operaciones.
+### 6. Testing
+Información sobre las estrategias y procesos de prueba implementados para asegurar la calidad del software.
 
-### 7. Prevención y Monitoreo
-* Sistema de Monitoreo: Herramientas y técnicas para monitorear la seguridad.
-* Capacitación en Seguridad: Programas de capacitación para el personal.
+* Test Cases
+Documentación detallada sobre los casos de prueba diseñados para verificar la funcionalidad de la aplicación.
 
-### 8. Vulnerabilidades y Protección
-* Vulnerabilidades Cubiertas: Análisis de las vulnerabilidades abordadas en el proyecto.
+* Planificación de Test Cases
+Planilla con escenarios y casos de prueba futuros que guiarán al equipo de desarrollo.
 
-### 9. Interrelación Ciberseguridad y Proyecto
-* Requerimientos de Usuario: Identificación de requerimientos de usuario en relación a la seguridad.
-* Interrelación Ciberseguridad y Programación: Cómo la ciberseguridad se integra en el desarrollo.
+* Test Cases Ejecutados
+Registro de los casos de prueba que han sido ejecutados y sus resultados.
 
-### 10. Interrelación Ciberseguridad y Testing
-* Planificación de Casos de Prueba: Estrategias de testing para asegurar la calidad y seguridad.
-* Casos de Prueba Específicos: Detalles sobre casos de prueba relacionados con la ciberseguridad.
+* Accesibilidad
+Informes y análisis sobre la accesibilidad de la aplicación, asegurando que todos los usuarios puedan interactuar con ella de manera efectiva.
 
-### 11. Videos
-Una colección de videos que muestran la navegabilidad de nuestra aplicación y aspectos de seguridad.
+### 7. Videos App Reservas Médicas
+Colección de videos que demuestran la navegación y funcionalidades de la aplicación, proporcionando una guía visual para los usuarios.
+
