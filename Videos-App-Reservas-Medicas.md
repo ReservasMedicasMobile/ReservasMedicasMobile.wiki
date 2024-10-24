@@ -10,4 +10,4 @@ En este video, se presenta la aplicación en funcionamiento. Se demuestran todas
 
 ## Ciberseguridad
 ste video ofrece una visión general de las medidas de ciberseguridad implementadas en nuestra aplicación, incluyendo la fundamentación y el desarrollo de los procesos de autenticación y autorización.
-> [Video Ciberseguridad - Fundamentación y desarrollo de autenticacion y autorizacion]()
+> [Video Ciberseguridad - Fundamentación y desarrollo de autenticacion y autorizacion](https://drive.google.com/file/d/1kXGBbkE1dyc77hdcY4AtJmGicYnxLweE/view?usp=sharing)
