@@ -4,8 +4,6 @@ Bienvenido a la Wiki del proyecto Reservas Médicas Mobile, una aplicación dise
 Reservas Médicas Mobile es una extensión del sistema de reserva médica previamente desarrollado en una plataforma web. La aplicación móvil permite a los usuarios/pacientes gestionar sus citas médicas de forma accesible y conveniente, todo desde sus smartphones. Con un backend desarrollado en Django y un frontend en Android Studio, la aplicación ofrece funcionalidades clave para mejorar la experiencia del usuario.
 
 ## Navegación de la Wiki
-Ciberseguridad
-Documentación sobre las medidas y políticas de seguridad implementadas para proteger la información y garantizar la integridad del sistema.
 
 ### 1. Ciberseguridad
 Documentación sobre las medidas y políticas de seguridad implementadas para proteger la información y garantizar la integridad del sistema.
