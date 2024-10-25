@@ -1,0 +1,1 @@
+https://github.com/ReservasMedicasMobile/ReservasMedicasMobile/releases
