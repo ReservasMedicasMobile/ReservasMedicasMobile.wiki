@@ -1,4 +1,26 @@
-# Políticas de Seguridad y Gestión de Accesos
+### Políticas de Seguridad y Gestión de Accesos
+
+
+1) Contenerización y Aislamiento de Servicios
+Uso de Docker para aislar los componentes del backend de la aplicación, desarrollado en Django, en contenedores individuales. Esto limita el impacto de vulnerabilidades en los servicios y mejora la seguridad del sistema. Configuraciones de red y permisos específicos se aplican a cada contenedor para un mayor control sobre los accesos y el tráfico interno. Los contenedores están conectados en una red LAN interna, con puertos expuestos a la red externa solo para el proxy en los puertos 80 y 443.
+2) Proxy Inverso Seguro con Nginx
+Implementación de Nginx como proxy inverso para recibir todas las solicitudes y redirigirlas hacia los servicios internos. Este sistema oculta la arquitectura interna, dificulta el acceso no autorizado y mitigar ataques como DDoS. Se utiliza un certificado SSL en Nginx para asegurar la confidencialidad e integridad de los datos entre el cliente y el servidor.
+3) Autenticación y Autorización con JWT y Auth0
+Uso de JSON Web Tokens (JWT) para la autenticación de usuarios; estos tokens se emiten al inicio de sesión y se envían en cada solicitud. La autenticación mediante JWT mejora la seguridad al tener vigencia limitada y permitir autenticación sin almacenar sesiones en el servidor. Auth0 gestiona la autenticación segura, integrando OAuth y facilitando la autorización para que solo usuarios autorizados accedan a recursos específicos.
+4) hCaptcha y Bloqueo de Sesión
+Implementación de hCaptcha para proteger formularios contra bots y automatizaciones maliciosas, añadiendo una barrera de seguridad adicional. Además, se aplica un bloqueo de sesión que restringe los intentos de inicio de sesión fallidos, con un bloqueo temporal de cuenta tras múltiples intentos incorrectos, previniendo ataques de fuerza bruta.
+5) Cierre de Sesión Automático por Inactividad
+Cierre automático de sesión cuando un usuario permanece inactivo durante un tiempo determinado, protegiendo la privacidad y previniendo el acceso no autorizado en dispositivos desatendidos.
+6) Validaciones de Entrada en Formularios
+Validaciones exhaustivas en todos los campos de formularios, incluyendo verificación de formato de correo electrónico y longitud mínima. Esto garantiza la recepción de datos correctos, reduce el riesgo de errores y protege la aplicación contra entradas no válidas.
+7) Protección contra Inyección SQL y Enlaces Maliciosos
+Validaciones de entradas para mitigar el riesgo de inyección SQL y asegurar consultas SQL seguras, evitando el acceso no autorizado a datos. Además, se previene la inclusión de URLs en campos no permitidos, reduciendo el riesgo de enlaces maliciosos.
+8) Respaldo de Base de Datos
+Respaldo periódico de la base de datos "reservas médicas mobile" cada 48 horas, almacenado en formato SQL en un disco duro. Los archivos de respaldo más recientes reemplazan a los anteriores, asegurando disponibilidad de datos actualizados para recuperación ante pérdida de información.
+9) Políticas de Seguridad y Gestión de Accesos
+Definición de políticas de gestión de accesos que regulan los permisos y limitan el acceso a los recursos de la aplicación solo a usuarios autorizados. Estas políticas fortalecen la seguridad del sistema y minimizan el riesgo de accesos no autorizados.
+Estas medidas establecen un sistema seguro y robusto, protegiendo los datos y servicios de la aplicación mediante múltiples capas de seguridad.
+
 
 ## 1. Gestión de Accesos y Permisos
 
